@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google page</title>
+</head>
+<style>
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .logo{
+        font-size: 70px;
+        font-weight:bold ;
+        color:#14849d;
+        margin-bottom: 20px;
+    }
+    .search.box{
+        display: flex;
+        align-items: center;
+
+        border: 1px solid #ccc;
+        border-radius: 30px;
+        padding: 20px;
+        width: 500px;
+        margin-bottom: 30px;
+    }
+    .search-box input{
+        border:none;
+        outline:none;
+        flex: 1cm;
+        font-size: 15px;
+    }
+    .search-box button{
+        background: none;
+        border: none;
+        cursor:pointer;
+        font-size: 18px;
+    }
+    .shortcuts{
+        margin-top: 5px;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+    .shortcuts a {
+        display: flex;
+        flex-direction: column;
+        margin: 0 10px;
+        text-decoration: none;
+        font-size: 15px;
+        color: #333;
+        padding: 20px;
+    }
+    img{
+     width: 65%;
+     height: 45px;
+     display: flex;
+     flex-direction: column;
+    }
+    .img{
+       display: flex;
+       flex-direction: row;
+       gap:80px;
+       margin-right: 133px;
+    }
+</style>
+<body>
+    <div class="logo">Google</div>
+    <br />
+    <div class="search-box">
+    <input type="text" placeholder="search">
+    <button>🔍</button>
+    </div>
+     <br />
+      <br />
+    <div class="shortcuts">
+        <a href="#">GitHub</a>
+        <a href="#">YouTube</a>
+        <a href="#">ChatGPT</a>
+        <a href="#">Chrome</a>
+        <a href="#">Frontend Mentor</a>
+        <a href="#">+</a>
+    </div>
+    <div class="img">
+        <img src="github.PNG">
+        <img src="youtube.PNG">
+        <img src="chatgpt.PNG">
+        <img src="chrome.JPG">
+        <img src="frontendmentor.PNG">
+    </div>
+</body>
+</html>
